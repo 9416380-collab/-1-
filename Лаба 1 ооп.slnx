@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Lab3_1.DataAccess/Lab3_1.DataAccess.csproj" />
+  <Project Path="Lab3_1.Domain/Lab3_1.Domain.csproj" />
+  <Project Path="Лаба 1 ооп/Лаба 1 ооп.csproj" />
+</Solution>
